@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — Penny Juice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Oswald:wght@400;500;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="standalone-auth-body">
+  <main class="standalone-auth-wrap">
+    <div class="standalone-auth-card">
+      <!-- Centered Brand Mark -->
+      <a href="index.html" class="auth-brand-top">
+        <img src="Polished Silver Dollar Coin.png" alt="Penny Juice Logo" class="auth-brand-logo" />
+        <span class="auth-brand-script">Penny Juice</span>
+      </a>
+
+      <!-- Mode Switcher Tabs -->
+      <div class="auth-tabs centered-tabs" role="tablist">
+        <button type="button" class="auth-tab active" data-mode="login">LOG IN</button>
+        <button type="button" class="auth-tab" data-mode="signup">CREATE ACCOUNT</button>
+      </div>
+
+      <h1 id="auth-heading" class="standalone-auth-heading">WELCOME BACK</h1>
+      <p id="auth-subtext" class="auth-form-desc">
+        Enter your email and password to continue.
+      </p>
+
+      <form id="auth-form" class="auth-form">
+        <!-- Name Field (Only shown when Create Account is tapped) -->
+        <div class="form-group" id="name-field-group" hidden>
+          <label for="auth-name">FULL NAME</label>
+          <input type="text" id="auth-name" placeholder="e.g. Clarence Alde" />
+        </div>
+
+        <div class="form-group">
+          <label for="auth-email">EMAIL ADDRESS</label>
+          <input type="email" id="auth-email" placeholder="clarencejomari@gmail.com" required />
+        </div>
+
+        <div class="form-group">
+          <div class="label-row">
+            <label for="auth-password">PASSWORD</label>
+            <a href="#" id="forgot-link" class="forgot-link">FORGOT PASSWORD?</a>
+          </div>
+          <div class="password-wrap">
+            <input type="password" id="auth-password" placeholder="password" required />
+            <button type="button" id="toggle-password" class="toggle-pw-btn">SHOW</button>
+          </div>
+        </div>
+
+        <button type="submit" id="auth-submit-btn" class="auth-submit-btn">LOG IN</button>
+
+        <!-- Confirmation Banner -->
+        <div id="auth-feedback" class="form-success" hidden></div>
+      </form>
+
+      <a href="index.html" class="back-home-link">&larr; BACK TO HOME</a>
+    </div>
+  </main>
+
+  <script>
+    const authTabs = document.querySelectorAll('.auth-tab');
+    const nameGroup = document.getElementById('name-field-group');
+    const nameInput = document.getElementById('auth-name');
+    const authHeading = document.getElementById('auth-heading');
+    const authSubtext = document.getElementById('auth-subtext');
+    const authSubmitBtn = document.getElementById('auth-submit-btn');
+    const forgotLink = document.getElementById('forgot-link');
+    const authFeedback = document.getElementById('auth-feedback');
+    const authForm = document.getElementById('auth-form');
+
+    let currentMode = 'login';
+
+    authTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        authTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        currentMode = tab.getAttribute('data-mode');
+        authFeedback.hidden = true;
+
+        if (currentMode === 'signup') {
+          nameGroup.hidden = false;
+          nameInput.required = true;
+          authHeading.textContent = 'CREATE YOUR ACCOUNT';
+          authSubtext.textContent = 'Fill in your details below to get started.';
+          authSubmitBtn.textContent = 'CREATE ACCOUNT';
+          forgotLink.style.display = 'none';
+        } else {
+          nameGroup.hidden = true;
+          nameInput.required = false;
+          authHeading.textContent = 'WELCOME BACK';
+          authSubtext.textContent = 'Enter your email and password to continue.';
+          authSubmitBtn.textContent = 'LOG IN';
+          forgotLink.style.display = 'inline';
+        }
+      });
+    });
+
+    const pwInput = document.getElementById('auth-password');
+    const togglePwBtn = document.getElementById('toggle-password');
+    togglePwBtn.addEventListener('click', () => {
+      if (pwInput.type === 'password') {
+        pwInput.type = 'text';
+        togglePwBtn.textContent = 'HIDE';
+      } else {
+        pwInput.type = 'password';
+        togglePwBtn.textContent = 'SHOW';
+      }
+    });
+
+    authForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      authFeedback.hidden = false;
+      authFeedback.textContent =
+        currentMode === 'signup'
+          ? '✓ Account created! Redirecting you home...'
+          : '✓ Signed in! Redirecting you home...';
+
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 1400);
+    });
+  </script>
+</body>
+</html>

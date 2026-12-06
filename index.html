@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penny Juice — Fresh Fruits</title>
+
+  <!-- Browser Tab Logo -->
+  <link rel="icon" type="image/png" href="Polished Silver Dollar Coin.png" />
+
+  <!-- Google Fonts matching the script headline and clean condensed UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Oswald:wght@400;500;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+      <a href="#" class="brand">
+        <img src="Polished Silver Dollar Coin.png" alt="Penny Juice Logo" class="brand-logo" />
+        <span class="brand-name">PENNY<br />JUICE</span>
+      </a>
+
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a href="#shop" class="pill pill-light">SHOP</a>
+        <a href="#learn" class="pill pill-dark">LEARN</a>
+        <a href="#ingredients" class="pill pill-light">INGREDIENTS</a>
+        <a href="#blog" class="pill pill-dark">BLOG</a>
+        <a href="contanct.html" class="pill pill-light">CONTACT</a>
+      </nav>
+
+      <div class="utility-links">
+        <a href="#search">SEARCH</a>
+        <a href="login.html">LOG 0UT</a>
+        <a href="#cart" id="cart-link" role="button" aria-haspopup="dialog" aria-controls="cart-drawer">CART (0)</a>
+      </div>
+    </header>
+    
+    <main>
+      <!-- Hero Banner Section -->
+      <section class="hero-banner">
+        <!-- Left Drinks Illustration Cluster -->
+        <div class="hero-drinks-left">
+          <img src="IMG_0601.PNG" alt="Assorted fresh fruit juices and cocktails" />
+        </div>
+
+        <!-- Center Headline -->
+        <div class="hero-center">
+          <h1 class="hero-title">Fresh Fruits</h1>
+          <p class="hero-subtitle">Enjoy a healthy Penny juice drinks!</p>
+        </div>
+
+        <!-- Right Website Info & Enlarged Fruit Sticker -->
+        <div class="hero-featured">
+          <div class="featured-text">
+            <h2>PURE COLD-PRESSED GOODNESS</h2>
+            <p>
+              Penny Juice crafts 100% organic, cold-pressed fruit drinks with
+              zero added sugar—bringing farm-fresh hydration and vibrant flavor
+              straight to your cup.
+            </p>
+          </div>
+
+          <div class="featured-visual">
+            <img src="KKOE3469.PNG" alt="Fresh organic fruit cluster" class="featured-glass" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Feature Cards & Carousel Arrows -->
+      <section class="features-row">
+        <button class="carousel-arrow arrow-left" aria-label="Previous slide">&#8592;</button>
+
+        <div class="cards-grid">
+          <!-- Mission Card -->
+          <article class="card card-mission">
+            <h3>OUR MISSION FOR CLEAN AND FRESH JUICE</h3>
+            <p>
+              We are committed to providing organic, plant-based juices that
+              refresh and energize your body, promoting a healthier lifestyle
+              while protecting the planet.
+            </p>
+          </article>
+
+          <!-- New Flavors Card -->
+          <article class="card card-image card-pink">
+            <img src="F.png" alt="Three fruit cocktail glasses" />
+            <a href="#shop" class="card-btn">NEW FLAVORS</a>
+          </article>
+
+          <!-- Sustainability Card -->
+          <article class="card card-image card-cream">
+            <img src="BEZP8858.PNG" alt="Two hands toasting glasses" />
+            <a href="#learn" class="card-btn">SUSTAINABILITY</a>
+          </article>
+
+          <!-- Store Finder Card -->
+          <article class="card card-image card-lilac">
+            <img src="store.png" alt="Rustic beach juice bar stand" />
+            <a href="contanct.html" class="card-btn">STORE FINDER</a>
+          </article>
+        </div>
+
+        <button class="carousel-arrow arrow-right" aria-label="Next slide">&#8594;</button>
+      </section>
+
+      <!-- SHOP SECTION (8 Fresh Juices) -->
+      <section id="shop" class="shop-section">
+        <div class="shop-header">
+          <h2 class="shop-title">Our Fresh Juices</h2>
+          <p class="shop-subtitle">Cold-pressed daily with organic fruits and zero added sugar</p>
+
+         <!-- Category Filter Pills -->
+          <div class="shop-filters">
+            <button class="filter-pill active" data-filter="all">ALL DRINKS (8)</button>
+            <button class="filter-pill" data-filter="citrus">CITRUS &amp; ZEST</button>
+            <button class="filter-pill" data-filter="berry">BERRY &amp; CHERRY</button>
+            <button class="filter-pill" data-filter="sparkling">SPARKLING &amp; TONIC</button>
+          </div>
+        </div>
+
+        <!-- 8-Item Product Grid -->
+        <div class="shop-grid">
+          <!-- Item 1 -->
+          <article class="product-card" data-category="citrus">
+            <span class="product-price">₱150.00</span>
+            <div class="product-img-wrap">
+              <img src="FTKK9603.PNG" alt="VELVET POMELO MARTINI" />
+            </div>
+            <h3>VELVET POMELO MARTINI</h3>
+            <p>Fresh pink grapefruit, smooth gin, and a touch of sweet elderflower.</p>
+            <button class="add-cart-btn" data-name="VELVET POMELO MARTINI" data-price="150" data-img="FTKK9603.PNG">ADD TO CART</button>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="product-card" data-category="berry">
+            <span class="product-price">₱140.00</span>
+            <div class="product-img-wrap">
+              <img src="ATBT5139.PNG" alt="MIDNIGHT BERRY SPRITZ" />
+            </div>
+            <h3>MIDNIGHT BERRY SPRITZ</h3>
+            <p>Sweet dark grapes, bright orange slice, and crisp sparkling wine.</p>
+            <button class="add-cart-btn" data-name="MIDNIGHT BERRY SPRITZ" data-price="140" data-img="ATBT5139.PNG">ADD TO CART</button>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="product-card" data-category="sparkling">
+            <span class="product-price">₱160.00</span>
+            <div class="product-img-wrap">
+              <img src="XNSM5664.PNG" alt="GOLDEN SUNRISE FIZZ" />
+            </div>
+            <h3>GOLDEN SUNRISE FIZZ</h3>
+            <p>Sweet maraschino cherry, zesty lemon wheel, and chilled sparkling citrus.</p>
+            <button class="add-cart-btn" data-name="GOLDEN SUNRISE FIZZ" data-price="160" data-img="XNSM5664.PNG">ADD TO CART</button>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="product-card" data-category="citrus">
+            <span class="product-price">₱155.00</span>
+            <div class="product-img-wrap">
+              <img src="KMDF5437.PNG" alt="CRYSTAL LIME MARGARITA" />
+            </div>
+            <h3>CRYSTAL LIME MARGARITA</h3>
+            <p>Freshly squeezed lime, smooth agave spirit, and a salted crystal rim.</p>
+            <button class="add-cart-btn" data-name="CRYSTAL LIME MARGARITA" data-price="155" data-img="KMDF5437.PNG">ADD TO CART</button>
+          </article>
+
+          <!-- Item 5 -->
+          <article class="product-card" data-category="berry">
+            <span class="product-price">₱145.00</span>
+            <div class="product-img-wrap">
+              <img src="QSFD3321.PNG" alt="CRIMSON CHERRY COUPE" />
+            </div>
+            <h3>CRIMSON CHERRY COUPE</h3>
+            <p>Rich dark cherry, smooth aged bourbon, and a hint of sweet vermouth.</p>
+            <button class="add-cart-btn" data-name="CRIMSON CHERRY COUPE" data-price="145" data-img="QSFD3321.PNG">ADD TO CART</button>
+          </article>
+
+          <!-- Item 6 -->
+          <article class="product-card" data-category="sparkling">
+            <span class="product-price">₱150.00</span>
+            <div class="product-img-wrap">
+              <img src="DEAM3822.PNG" alt="SUNLIT CITRUS COLLINS" />
+            </div>
+            <h3>SUNLIT CITRUS COLLINS</h3>
+            <p>Freshly sliced yellow lemon, smooth botanical gin, and chilled sparkling soda.</p>
+            <button class="add-cart-btn" data-name="SUNLIT CITRUS COLLINS" data-price="150" data-img="DEAM3822.PNG">ADD TO CART</button>
+          </article>
+
+          <!-- Item 7 -->
+          <article class="product-card" data-category="sparkling">
+            <span class="product-price">₱165.00</span>
+            <div class="product-img-wrap">
+              <img src="NWAW3182.PNG" alt="BOTANICAL RUBY TONIC" />
+            </div>
+            <h3>BOTANICAL RUBY TONIC</h3>
+            <p>Fresh pink grapefruit, aromatic rosemary sprig, and crisp sparkling tonic.</p>
+            <button class="add-cart-btn" data-name="BOTANICAL RUBY TONIC" data-price="165" data-img="NWAW3182.PNG">ADD TO CART</button>
+          </article>
+
+          <!-- Item 8 -->
+          <article class="product-card" data-category="citrus">
+            <span class="product-price">₱145.00</span>
+            <div class="product-img-wrap">
+              <img src="BPWR8392.PNG" alt="AMBER SUNSET COUPE" />
+            </div>
+            <h3>AMBER SUNSET COUPE</h3>
+            <p>Sweet maraschino cherry, fresh orange slice, and smooth citrus liqueur.</p>
+            <button class="add-cart-btn" data-name="AMBER SUNSET COUPE" data-price="145" data-img="BPWR8392.PNG">ADD TO CART</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- LEARN SECTION -->
+      <section id="learn" class="learn-section">
+        <div class="learn-header">
+          <h2 class="learn-title">Learn Our Craft</h2>
+          <p class="learn-subtitle">
+            Discover how we turn sun-ripened organic fruits into pure, cold-pressed vitality
+          </p>
+        </div>
+
+        <div class="learn-steps-grid">
+          <article class="learn-card learn-card-pink">
+            <span class="step-badge">01</span>
+            <h3>FARM-FRESH HARVEST</h3>
+            <p>
+              We partner directly with local organic orchards to pick fruits at
+              peak ripeness—locking in natural sweetness without syrups or concentrates.
+            </p>
+          </article>
+
+          <article class="learn-card learn-card-cream">
+            <span class="step-badge">02</span>
+            <h3>GENTLE COLD-PRESSING</h3>
+            <p>
+              Instead of heat pasteurization that destroys delicate vitamins, we
+              use hydraulic cold-pressing to preserve 100% of live enzymes and nutrients.
+            </p>
+          </article>
+
+          <article class="learn-card learn-card-lilac">
+            <span class="step-badge">03</span>
+            <h3>ECO-CONSCIOUS BOTTLING</h3>
+            <p>
+              Every bottle is crafted from recyclable materials and delivered fresh
+              daily so you get maximum flavor with minimal environmental footprint.
+            </p>
+          </article>
+        </div>
+
+        <div class="learn-spotlight">
+          <div class="spotlight-tabs">
+            <button class="learn-tab active" data-topic="immunity">IMMUNITY BOOST</button>
+            <button class="learn-tab" data-topic="hydration">PURE HYDRATION</button>
+            <button class="learn-tab" data-topic="zero-sugar">ZERO ADDED SUGAR</button>
+          </div>
+
+          <div class="spotlight-body">
+            <div class="spotlight-text">
+              <h3 id="spotlight-heading">RICH IN NATURAL VITAMIN C &amp; ANTIOXIDANTS</h3>
+              <p id="spotlight-desc">
+                Every bottle of Penny Juice packs whole-fruit polyphenols and citrus bioflavonoids
+                that support daily immune defense and natural energy—with zero artificial preservatives.
+              </p>
+            </div>
+            <div class="spotlight-stats">
+              <div class="stat-circle">
+                <strong id="stat-1-num">100%</strong>
+                <span id="stat-1-label">RAW FRUIT</span>
+              </div>
+              <div class="stat-circle">
+                <strong id="stat-2-num">0g</strong>
+                <span id="stat-2-label">ADDED SUGAR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INGREDIENTS SECTION -->
+      <section id="ingredients" class="ingredients-section">
+        <div class="ingredients-header">
+          <h2 class="ingredients-title">Pure Ingredients</h2>
+          <p class="ingredients-subtitle">
+            Every pour is crafted from whole citrus, orchard fruits, and aromatic botanicals—never concentrates, dyes, or fillers
+          </p>
+        </div>
+
+        <div class="ingredients-grid">
+          <article class="ingredient-card ing-pink">
+            <div class="ing-top">
+              <span class="ing-tag">ANTIOXIDANTS + RICHNESS</span>
+              <span class="ing-origin">ORCHARD HARVEST</span>
+            </div>
+            <h3>DARK CHERRIES &amp; GRAPES</h3>
+            <p>
+              Sun-ripened dark cherries and concord grapes rich in anthocyanins and
+              natural antioxidants for deep ruby color and bold, velvety sweetness.
+            </p>
+            <div class="ing-nutrients">
+              <span>Antioxidants</span>
+              <span>Anthocyanins</span>
+              <span>Potassium</span>
+            </div>
+          </article>
+
+          <article class="ingredient-card ing-cream">
+            <div class="ing-top">
+              <span class="ing-tag">BRIGHT + REFRESHING</span>
+              <span class="ing-origin">FRESH-PRESSED</span>
+            </div>
+            <h3>PINK GRAPEFRUIT &amp; POMELO</h3>
+            <p>
+              Juicy ruby grapefruits and sweet pink pomelos that bring a crisp,
+              bittersweet citrus balance and vibrant natural aroma to every glass.
+            </p>
+            <div class="ing-nutrients">
+              <span>Vitamin C</span>
+              <span>Lycopene</span>
+              <span>Bioflavonoids</span>
+            </div>
+          </article>
+
+          <article class="ingredient-card ing-lilac">
+            <div class="ing-top">
+              <span class="ing-tag">ZEST + CLARITY</span>
+              <span class="ing-origin">COLD-PRESSED</span>
+            </div>
+            <h3>LEMON, LIME &amp; SWEET ORANGE</h3>
+            <p>
+              Freshly squeezed yellow lemons, key limes, and Valencia oranges
+              packed with bright citrus oils for a clean, uplifting finish.
+            </p>
+            <div class="ing-nutrients">
+              <span>Vitamin C</span>
+              <span>Citric Acid</span>
+              <span>Electrolytes</span>
+            </div>
+          </article>
+
+          <article class="ingredient-card ing-cream">
+            <div class="ing-top">
+              <span class="ing-tag">AROMATIC + FLORAL</span>
+              <span class="ing-origin">GARDEN HARVEST</span>
+            </div>
+            <h3>ELDERFLOWER &amp; ROSEMARY</h3>
+            <p>
+              Fragrant elderflower blossoms paired with fresh garden rosemary sprigs
+              for soothing herbal depth and subtle floral elegance.
+            </p>
+            <div class="ing-nutrients">
+              <span>Polyphenols</span>
+              <span>Essential Oils</span>
+              <span>Anti-Inflammatory</span>
+            </div>
+          </article>
+
+          <article class="ingredient-card ing-lilac">
+            <div class="ing-top">
+              <span class="ing-tag">SMALL-BATCH + SMOOTH</span>
+              <span class="ing-origin">CRAFT DISTILLED</span>
+            </div>
+            <h3>BOTANICAL SPIRITS &amp; AGAVE</h3>
+            <p>
+              Clean juniper botanicals, smooth blue agave, and aged oak notes
+              crafted in small batches for balanced, refined complexity.
+            </p>
+            <div class="ing-nutrients">
+              <span>Botanicals</span>
+              <span>Pure Agave</span>
+              <span>Zero Additives</span>
+            </div>
+          </article>
+
+          <article class="ingredient-card ing-pink">
+            <div class="ing-top">
+              <span class="ing-tag">CRISP EFFERVESCENCE</span>
+              <span class="ing-origin">TRIPLE-FILTERED</span>
+            </div>
+            <h3>SPARKLING TONIC &amp; SODA</h3>
+            <p>
+              Crisp mineral spring water infused with natural quinine and fine
+              bubbles for a refreshing, lively finish without artificial sweeteners.
+            </p>
+            <div class="ing-nutrients">
+              <span>Natural Quinine</span>
+              <span>Fine Bubbles</span>
+              <span>Pure H2O</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="clean-label-bar">
+          <div class="clean-item"><span>&#10003;</span> NO ARTIFICIAL COLORS</div>
+          <div class="clean-item"><span>&#10003;</span> NO HIGH-FRUCTOSE SYRUP</div>
+          <div class="clean-item"><span>&#10003;</span> 100% FRESH CITRUS &amp; FRUIT</div>
+          <div class="clean-item"><span>&#10003;</span> GLUTEN-FREE &amp; VEGAN</div>
+        </div>
+      </section>
+
+      <!-- BLOG SECTION -->
+      <section id="blog" class="blog-section">
+        <div class="blog-header">
+          <h2 class="blog-title">Fresh Journal</h2>
+          <p class="blog-subtitle">Snapshots from our orchards, kitchen &amp; community</p>
+        </div>
+
+        <div class="blog-grid">
+          <article
+            class="blog-card blog-featured blog-card-peach blog-read-btn"
+            data-title="WHY COLD-PRESSED KEEPS VITAMINS ALIVE"
+            data-tag="WELLNESS • NOV 18, 2026"
+            data-body="Hydraulic cold-pressing extracts 100% raw fruit juice without heat—preserving natural Vitamin C, live enzymes, and bright orchard flavor in every bottle."
+          >
+            <div class="blog-photo-stage featured-stage">
+              <span class="blog-tag">WELLNESS</span>
+              <img src="IMG_0601.PNG" alt="Assorted cold-pressed fruit drinks" />
+            </div>
+
+            <div class="blog-caption">
+              <h3>WHY COLD-PRESSED KEEPS VITAMINS ALIVE</h3>
+              <span class="blog-action-pill">VIEW STORY &rarr;</span>
+            </div>
+          </article>
+
+          <div class="blog-side-stack">
+            <article
+              class="blog-card blog-side-card blog-card-cream blog-read-btn"
+              data-title="3 SPARKLING CITRUS MOCKTAILS"
+              data-tag="RECIPES • NOV 12, 2026"
+              data-body="1. Berry Mint Fizz over crushed ice. 2. Golden Mango Sunset with Meyer lemon. 3. Ruby Hibiscus Tonic with fresh rosemary."
+            >
+              <div class="blog-side-img">
+                <img src="CGWD3201.PNG" alt="Sparkling fruit mocktails" />
+              </div>
+              <div class="blog-side-info">
+                <span class="blog-tag">RECIPES</span>
+                <h3>3 SPARKLING CITRUS MOCKTAILS</h3>
+                <span class="blog-mini-link">SEE RECIPE &rarr;</span>
+              </div>
+            </article>
+
+            <article
+              class="blog-card blog-side-card blog-card-mint blog-read-btn"
+              data-title="MEET OUR LOCAL ORCHARD FARMERS"
+              data-tag="ORCHARDS • NOV 04, 2026"
+              data-body="Over 85% of Penny Juice fruits are harvested from pesticide-free local partner farms, and all leftover fruit pulp goes right back into orchard compost."
+            >
+              <div class="blog-side-img">
+                <img src="TDMI6732.PNG" alt="Toasting fresh juice glasses" />
+              </div>
+              <div class="blog-side-info">
+                <span class="blog-tag">ORCHARDS</span>
+                <h3>MEET OUR LOCAL FARMERS</h3>
+                <span class="blog-mini-link">READ MORE &rarr;</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="blog-gallery-strip">
+          <div class="gallery-tile tile-mint">
+            <img src="JMQK3861.PNG" alt="Beach juice bar stand" />
+            <span>SUNSET JUICE BAR</span>
+          </div>
+          <div class="gallery-tile tile-peach">
+            <img src="newF.png" alt="Freshly poured fruit glasses" />
+            <span>MORNING PRESS</span>
+          </div>
+          <div class="gallery-tile tile-cream">
+            <img src="PUQF9496.PNG" alt="Cheers with fresh juice" />
+            <span>ZERO-WASTE PULP</span>
+          </div>
+          <div class="gallery-tile tile-mint">
+            <img src="Colorful Summer Mocktail Collection.png" alt="Summer citrus lineup" />
+            <span>SUMMER LINEUP</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- =========================================================
+       JOLLIBEE-STYLE KIOSK CART DRAWER WITH SIDE ADD-ONS
+       ========================================================= -->
+  <div id="cart-backdrop" class="cart-backdrop" hidden></div>
+
+  <aside
+    id="cart-drawer"
+    class="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    hidden
+  >
+    <div class="cart-header">
+      <div>
+        <h2 id="cart-drawer-title">YOUR ORDER</h2>
+        <span class="kiosk-badge">DINE-IN / TAKEOUT KIOSK</span>
+      </div>
+      <button type="button" id="close-cart-btn" class="cart-close-btn" aria-label="Close cart">
+        &#10005;
+      </button>
+    </div>
+
+    <!-- Scrollable Body: Ordered Items + Kiosk Side Add-Ons -->
+    <div class="cart-scroll-body">
+      <div id="cart-items-container" class="cart-items" aria-live="polite">
+        <p class="cart-empty-msg">Your cart is currently empty. Add some fresh juice!</p>
+      </div>
+
+      <!-- Jollibee-Style Upsell Add-Ons Shelf -->
+      <div class="kiosk-addons-section">
+        <div class="addons-heading">
+          <h3>COMPLETE YOUR DRINK!</h3>
+          <p>Tap to add a fresh side or dessert</p>
+        </div>
+
+        <div class="addons-grid">
+          <div class="addon-card">
+            <span class="addon-emoji" aria-hidden="true">🍨</span>
+            <div class="addon-details">
+              <h4>Coconut Mango Sorbet</h4>
+              <span class="addon-price">+₱65.00</span>
+            </div>
+            <button type="button" class="addon-tap-btn" data-name="Coconut Mango Sorbet (Side)" data-price="65" data-img="Tropical Mango Cocktail Cutout.png">
+              + ADD
+            </button>
+          </div>
+
+          <div class="addon-card">
+            <span class="addon-emoji" aria-hidden="true">🧇</span>
+            <div class="addon-details">
+              <h4>Honey Oat Waffle Bites</h4>
+              <span class="addon-price">+₱75.00</span>
+            </div>
+            <button type="button" class="addon-tap-btn" data-name="Honey Oat Waffle Bites (Side)" data-price="75" data-img="F.png">
+              + ADD
+            </button>
+          </div>
+
+          <div class="addon-card">
+            <span class="addon-emoji" aria-hidden="true">🍓</span>
+            <div class="addon-details">
+              <h4>Berry Chia Fruit Cup</h4>
+              <span class="addon-price">+₱70.00</span>
+            </div>
+            <button type="button" class="addon-tap-btn" data-name="Berry Chia Fruit Cup (Side)" data-price="70" data-img="Berry Hibiscus Splash Drink.png">
+              + ADD
+            </button>
+          </div>
+
+          <div class="addon-card">
+            <span class="addon-emoji" aria-hidden="true">🍎</span>
+            <div class="addon-details">
+              <h4>Crispy Cinnamon Apple Chips</h4>
+              <span class="addon-price">+₱55.00</span>
+            </div>
+            <button type="button" class="addon-tap-btn" data-name="Crispy Apple Chips (Side)" data-price="55" data-img="citrus.png">
+              + ADD
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-subtotal-row">
+        <span>TOTAL AMOUNT</span>
+        <span id="cart-subtotal">₱0.00</span>
+      </div>
+      <button type="button" id="checkout-btn" class="cart-checkout-btn">
+        CONFIRM &amp; PLACE ORDER
+      </button>
+    </div>
+  </aside>
+
+  <!-- =========================================================
+       UNIFIED JAVASCRIPT (Navigation, Filters, Tabs & Kiosk Cart)
+       ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Smooth scroll for anchor links
+      document.querySelectorAll('a[href="#shop"], a[href="#learn"], a[href="#ingredients"], a[href="#blog"]').forEach(link => {
+        link.addEventListener('click', function (e) {
+          const targetId = this.getAttribute('href').substring(1);
+          const targetEl = document.getElementById(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      // 2. Category filter pills (Shop)
+      const filterButtons = document.querySelectorAll('.filter-pill');
+      const productCards = document.querySelectorAll('.product-card');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filter = btn.getAttribute('data-filter');
+          productCards.forEach(card => {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // 3. Interactive Wellness Tabs (Learn Section)
+      const learnData = {
+        immunity: {
+          heading: 'RICH IN NATURAL VITAMIN C & ANTIOXIDANTS',
+          desc: 'Every bottle of Penny Juice packs whole-fruit polyphenols and citrus bioflavonoids that support daily immune defense and natural energy—with zero artificial preservatives.',
+          stat1Num: '100%',
+          stat1Label: 'RAW FRUIT',
+          stat2Num: '0g',
+          stat2Label: 'ADDED SUGAR'
+        },
+        hydration: {
+          heading: 'PLANT-BASED ELECTROLYTES & CELLULAR HYDRATION',
+          desc: 'Infused with crisp cucumber, citrus, and coconut water extracts to replenish essential potassium and magnesium naturally after workouts or warm days.',
+          stat1Num: '3x',
+          stat1Label: 'ELECTROLYTES',
+          stat2Num: '24hr',
+          stat2Label: 'FRESH PRESS'
+        },
+        'zero-sugar': {
+          heading: 'SWEETENED ONLY BY SUN-RIPENED ORCHARDS',
+          desc: 'We never use cane sugar, high-fructose syrups, or artificial sweeteners. All sweetness comes straight from whole pressed berries, mangoes, and apples.',
+          stat1Num: '0%',
+          stat1Label: 'CONCENTRATES',
+          stat2Num: '100%',
+          stat2Label: 'ORGANIC'
+        }
+      };
+
+      const learnTabs = document.querySelectorAll('.learn-tab');
+      learnTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          learnTabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+
+          const info = learnData[tab.getAttribute('data-topic')];
+          if (info) {
+            document.getElementById('spotlight-heading').textContent = info.heading;
+            document.getElementById('spotlight-desc').textContent = info.desc;
+            document.getElementById('stat-1-num').textContent = info.stat1Num;
+            document.getElementById('stat-1-label').textContent = info.stat1Label;
+            document.getElementById('stat-2-num').textContent = info.stat2Num;
+            document.getElementById('stat-2-label').textContent = info.stat2Label;
+          }
+        });
+      });
+
+      // 4. Jollibee-Style Kiosk Cart Drawer + Upsell Add-Ons
+      const cartLink = document.getElementById('cart-link');
+      const cartDrawer = document.getElementById('cart-drawer');
+      const cartBackdrop = document.getElementById('cart-backdrop');
+      const closeCartBtn = document.getElementById('close-cart-btn');
+      const cartItemsContainer = document.getElementById('cart-items-container');
+      const cartSubtotalEl = document.getElementById('cart-subtotal');
+      const checkoutBtn = document.getElementById('checkout-btn');
+
+      let cart = JSON.parse(localStorage.getItem('pennyJuiceCart')) || [];
+
+      function openCart() {
+        cartDrawer.hidden = false;
+        cartBackdrop.hidden = false;
+        cartDrawer.style.display = 'flex';
+        cartBackdrop.style.display = 'block';
+        closeCartBtn.focus();
+      }
+
+      function closeCart() {
+        cartDrawer.hidden = true;
+        cartBackdrop.hidden = true;
+        cartDrawer.style.display = 'none';
+        cartBackdrop.style.display = 'none';
+        cartLink.focus();
+      }
+
+      function addItemToCart(name, price, img) {
+        const existing = cart.find(item => item.name === name);
+        if (existing) {
+          existing.qty += 1;
+        } else {
+          cart.push({ name, price, img, qty: 1 });
+        }
+        renderCart();
+      }
+
+      function renderCart() {
+        localStorage.setItem('pennyJuiceCart', JSON.stringify(cart));
+
+        const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+        cartLink.textContent = `CART (${totalQty})`;
+
+        if (cart.length === 0) {
+          cartItemsContainer.innerHTML =
+            '<p class="cart-empty-msg">Your cart is empty. Tap any juice or add a side below!</p>';
+          cartSubtotalEl.textContent = '₱0.00';
+          return;
+        }
+
+        let subtotal = 0;
+        cartItemsContainer.innerHTML = cart
+          .map((item, idx) => {
+            subtotal += item.price * item.qty;
+            return `
+              <div class="cart-item">
+                <img src="${item.img}" alt="${item.name}" class="cart-item-thumb" />
+                <div class="cart-item-info">
+                  <h3>${item.name}</h3>
+                  <p>₱${(item.price * item.qty).toFixed(2)}</p>
+                </div>
+                <div class="cart-qty-controls">
+                  <button type="button" class="cart-qty-btn" data-action="dec" data-index="${idx}" aria-label="Decrease quantity of ${item.name}">−</button>
+                  <span>${item.qty}</span>
+                  <button type="button" class="cart-qty-btn" data-action="inc" data-index="${idx}" aria-label="Increase quantity of ${item.name}">+</button>
+                  <button type="button" class="cart-remove-btn" data-action="remove" data-index="${idx}" aria-label="Remove ${item.name}">✕</button>
+                </div>
+              </div>
+            `;
+          })
+          .join('');
+
+        cartSubtotalEl.textContent = `₱${subtotal.toFixed(2)}`;
+      }
+
+      cartLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        openCart();
+      });
+
+      closeCartBtn.addEventListener('click', closeCart);
+      cartBackdrop.addEventListener('click', closeCart);
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !cartDrawer.hidden) {
+          closeCart();
+        }
+      });
+
+      // Quantity +/- and Remove inside drawer
+      cartItemsContainer.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+
+        const index = Number(btn.getAttribute('data-index'));
+        const action = btn.getAttribute('data-action');
+
+        if (action === 'inc') {
+          cart[index].qty += 1;
+        } else if (action === 'dec') {
+          cart[index].qty -= 1;
+          if (cart[index].qty <= 0) cart.splice(index, 1);
+        } else if (action === 'remove') {
+          cart.splice(index, 1);
+        }
+        renderCart();
+      });
+
+      // Drink "ADD TO CART" buttons (automatically opens the kiosk drawer!)
+      document.querySelectorAll('.add-cart-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const name = btn.getAttribute('data-name');
+          const price = Number(btn.getAttribute('data-price'));
+          const img = btn.getAttribute('data-img');
+
+          addItemToCart(name, price, img);
+
+          const originalText = btn.textContent;
+          btn.textContent = 'ADDED!';
+          btn.style.backgroundColor = '#ea788d';
+          setTimeout(() => {
+            btn.textContent = originalText;
+            btn.style.backgroundColor = '';
+          }, 900);
+
+          openCart();
+        });
+      });
+
+      // Kiosk Side Dish / Dessert "+ ADD" buttons inside the cart
+      document.querySelectorAll('.addon-tap-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const name = btn.getAttribute('data-name');
+          const price = Number(btn.getAttribute('data-price'));
+          const img = btn.getAttribute('data-img');
+
+          addItemToCart(name, price, img);
+
+          const originalText = btn.textContent;
+          btn.textContent = '✓ ADDED';
+          btn.style.backgroundColor = '#4e9a51';
+          btn.style.color = '#ffffff';
+          setTimeout(() => {
+            btn.textContent = originalText;
+            btn.style.backgroundColor = '';
+            btn.style.color = '';
+          }, 700);
+        });
+      });
+
+      // Confirm Order button
+      checkoutBtn.addEventListener('click', () => {
+        if (cart.length === 0) {
+          alert('Your kiosk order is empty! Tap a fresh juice or side first.');
+          return;
+        }
+        const orderNum = Math.floor(100 + Math.random() * 900);
+        alert(`Order #${orderNum} Confirmed!\nTotal: ${cartSubtotalEl.textContent}\nPlease proceed to the Penny Juice counter.`);
+        cart = [];
+        renderCart();
+        closeCart();
+      });
+
+      renderCart();
+    });
+  </script>
+</body>
+</html>

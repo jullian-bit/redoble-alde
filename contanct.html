@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Penny Juice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Oswald:wght@400;500;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="navbar">
+      <a href="index.html" class="brand">
+        <img src="Polished Silver Dollar Coin.png" alt="Penny Juice Logo" class="brand-logo" />
+        <span class="brand-name">PENNY<br />JUICE</span>
+      </a>
+
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a href="index.html#shop" class="pill pill-light">SHOP</a>
+        <a href="index.html#learn" class="pill pill-light">LEARN</a>
+        <a href="index.html#ingredients" class="pill pill-light">INGREDIENTS</a>
+        <a href="index.html#blog" class="pill pill-light">BLOG</a>
+        <a href="#" class="pill pill-dark active" aria-current="page">CONTACT</a>
+      </nav>
+
+      <div class="utility-links">
+        <a href="index.html">HOME</a>
+        <a href="login.html">LOG OUT</a>
+        <a href="#cart" id="cart-link">CART (0)</a>
+      </div> 
+    </header>
+
+    <main>
+      <!-- CONTACT HERO BANNER -->
+      <section class="contact-hero">
+        <div class="contact-hero-text">
+          <h1 class="contact-title">Say Hello</h1>
+          <p class="contact-subtitle">
+            Questions about our cold-pressed juices, local orchard partners, or custom event orders? Drop us a note below!
+          </p>
+        </div>
+      </section>
+
+      <!-- CENTERED SINGLE-CARD CONTACT FORM -->
+      <section class="contact-centered-wrapper">
+        <div class="contact-form-card">
+          <div class="form-card-header">
+            <h2>SEND US A MESSAGE</h2>
+            <p class="form-intro">We reply to every message within 24 hours.</p>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="sender-name">YOUR NAME</label>
+                <input type="text" id="sender-name" placeholder="e.g. Jullian Yzabel Alde" required />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">EMAIL ADDRESS</label>
+                <input type="email" id="sender-email" placeholder="jullianalde@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiry-topic">WHAT CAN WE HELP WITH?</label>
+              <select id="inquiry-topic">
+                <option value="order">Online Order &amp; Delivery</option>
+                <option value="flavors">Juice Flavors &amp; Ingredients</option>
+                <option value="wholesale">Wholesale &amp; Events</option>
+                <option value="other">Just Saying Hi!</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">MESSAGE</label>
+              <textarea id="sender-message" rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit-btn">SEND MESSAGE</button>
+
+            <!-- Instant Confirmation Banner (Hidden until submitted) -->
+            <div id="form-success" class="form-success" hidden>
+              &#10003; Thank you! Your message has been sent to our juice bar team.
+            </div>
+          </form>
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Interactive Form Feedback Script -->
+  <script>
+    const contactForm = document.getElementById('contact-form');
+    const successMsg = document.getElementById('form-success');
+
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      successMsg.hidden = false;
+      contactForm.reset();
+      setTimeout(() => {
+        successMsg.hidden = true;
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
